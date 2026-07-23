@@ -1,0 +1,28 @@
+[1.611s] Invoking command in '/root/integration/src/move_arm_pkg': PYTHONPATH=/root/integration/build/move_arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/integration/install/move_arm_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/move_arm_pkg build --build-base /root/integration/build/move_arm_pkg/build install --record /root/integration/build/move_arm_pkg/install.log --install-scripts $base/lib/move_arm_pkg --single-version-externally-managed install_data
+[2.280s] running egg_info
+[2.329s] writing ../../build/move_arm_pkg/move_arm_pkg.egg-info/PKG-INFO
+[2.330s] writing dependency_links to ../../build/move_arm_pkg/move_arm_pkg.egg-info/dependency_links.txt
+[2.331s] writing entry points to ../../build/move_arm_pkg/move_arm_pkg.egg-info/entry_points.txt
+[2.331s] writing requirements to ../../build/move_arm_pkg/move_arm_pkg.egg-info/requires.txt
+[2.332s] writing top-level names to ../../build/move_arm_pkg/move_arm_pkg.egg-info/top_level.txt
+[2.435s] reading manifest file '../../build/move_arm_pkg/move_arm_pkg.egg-info/SOURCES.txt'
+[2.437s] writing manifest file '../../build/move_arm_pkg/move_arm_pkg.egg-info/SOURCES.txt'
+[2.437s] running build
+[2.438s] running build_py
+[2.438s] copying move_arm_pkg/Arm_Lib.py -> /root/integration/build/move_arm_pkg/build/lib/move_arm_pkg
+[2.439s] copying move_arm_pkg/__init__.py -> /root/integration/build/move_arm_pkg/build/lib/move_arm_pkg
+[2.439s] copying move_arm_pkg/move_arm_node.py -> /root/integration/build/move_arm_pkg/build/lib/move_arm_pkg
+[2.440s] running install
+[2.451s] running install_lib
+[2.501s] copying /root/integration/build/move_arm_pkg/build/lib/move_arm_pkg/move_arm_node.py -> /root/integration/install/move_arm_pkg/lib/python3.12/site-packages/move_arm_pkg
+[2.502s] byte-compiling /root/integration/install/move_arm_pkg/lib/python3.12/site-packages/move_arm_pkg/move_arm_node.py to move_arm_node.cpython-312.pyc
+[2.507s] running install_data
+[2.507s] copying resource/move_arm_pkg -> /root/integration/install/move_arm_pkg/share/ament_index/resource_index/packages
+[2.508s] copying package.xml -> /root/integration/install/move_arm_pkg/share/move_arm_pkg
+[2.508s] running install_egg_info
+[2.559s] removing '/root/integration/install/move_arm_pkg/lib/python3.12/site-packages/move_arm_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[2.559s] Copying ../../build/move_arm_pkg/move_arm_pkg.egg-info to /root/integration/install/move_arm_pkg/lib/python3.12/site-packages/move_arm_pkg-0.0.0-py3.12.egg-info
+[2.562s] running install_scripts
+[2.664s] Installing move_arm_node script to /root/integration/install/move_arm_pkg/lib/move_arm_pkg
+[2.665s] writing list of installed files to '/root/integration/build/move_arm_pkg/install.log'
+[2.738s] Invoked command in '/root/integration/src/move_arm_pkg' returned '0': PYTHONPATH=/root/integration/build/move_arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/integration/install/move_arm_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/move_arm_pkg build --build-base /root/integration/build/move_arm_pkg/build install --record /root/integration/build/move_arm_pkg/install.log --install-scripts $base/lib/move_arm_pkg --single-version-externally-managed install_data

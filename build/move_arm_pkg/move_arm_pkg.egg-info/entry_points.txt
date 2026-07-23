@@ -1,0 +1,2 @@
+[console_scripts]
+move_arm_node = move_arm_pkg.move_arm_node:main

@@ -1,0 +1,5 @@
+  File "/root/integration/install/move_arm_pkg/lib/python3.12/site-packages/move_arm_pkg/move_arm_node.py", line 49
+    self.LIMIT_X_MIN, self.LIMIT_X_MAX = -0.10, -0.20s
+                                                    ^
+SyntaxError: invalid decimal literal
+

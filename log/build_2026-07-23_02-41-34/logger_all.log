@@ -1,0 +1,180 @@
+[0.241s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.241s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffb5e40740>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb6fe9a30>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb6fe9a30>>, mixin_verb=('build',))
+[0.324s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.324s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.325s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.325s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.325s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.325s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.325s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/root/integration'
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/move_arm_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/move_arm_pkg) by extension 'ignore'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/move_arm_pkg) by extension 'ignore_ament_install'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/move_arm_pkg) by extensions ['colcon_pkg']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/move_arm_pkg) by extension 'colcon_pkg'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/move_arm_pkg) by extensions ['colcon_meta']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/move_arm_pkg) by extension 'colcon_meta'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/move_arm_pkg) by extensions ['ros']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/move_arm_pkg) by extension 'ros'
+[0.402s] DEBUG:colcon.colcon_core.package_identification:Package 'src/move_arm_pkg' with type 'ros.ament_python' and name 'move_arm_pkg'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_pkg) by extension 'ignore'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_pkg) by extension 'ignore_ament_install'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_pkg) by extensions ['colcon_pkg']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_pkg) by extension 'colcon_pkg'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_pkg) by extensions ['colcon_meta']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_pkg) by extension 'colcon_meta'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_pkg) by extensions ['ros']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_pkg) by extension 'ros'
+[0.404s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yolo_pkg' with type 'ros.ament_python' and name 'yolo_pkg'
+[0.404s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.404s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.404s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.443s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.443s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.449s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 287 installed packages in /opt/ros/jazzy
+[0.451s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'move_arm_pkg' build argument 'cmake_args' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'move_arm_pkg' build argument 'cmake_target' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'move_arm_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'move_arm_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'move_arm_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'move_arm_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'move_arm_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'move_arm_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'move_arm_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.545s] DEBUG:colcon.colcon_core.verb:Building package 'move_arm_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/root/integration/build/move_arm_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/root/integration/install/move_arm_pkg', 'merge_install': False, 'path': '/root/integration/src/move_arm_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.546s] Level 5:colcon.colcon_core.verb:set package 'yolo_pkg' build argument 'cmake_args' from command line to 'None'
+[0.546s] Level 5:colcon.colcon_core.verb:set package 'yolo_pkg' build argument 'cmake_target' from command line to 'None'
+[0.546s] Level 5:colcon.colcon_core.verb:set package 'yolo_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.546s] Level 5:colcon.colcon_core.verb:set package 'yolo_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.546s] Level 5:colcon.colcon_core.verb:set package 'yolo_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.546s] Level 5:colcon.colcon_core.verb:set package 'yolo_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.546s] Level 5:colcon.colcon_core.verb:set package 'yolo_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.546s] Level 5:colcon.colcon_core.verb:set package 'yolo_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.546s] Level 5:colcon.colcon_core.verb:set package 'yolo_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.546s] DEBUG:colcon.colcon_core.verb:Building package 'yolo_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/root/integration/build/yolo_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/root/integration/install/yolo_pkg', 'merge_install': False, 'path': '/root/integration/src/yolo_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.546s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.548s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.549s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/root/integration/src/move_arm_pkg' with build type 'ament_python'
+[0.549s] Level 1:colcon.colcon_core.shell:create_environment_hook('move_arm_pkg', 'ament_prefix_path')
+[0.554s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/integration/install/move_arm_pkg/share/move_arm_pkg/hook/ament_prefix_path.ps1'
+[0.556s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/integration/install/move_arm_pkg/share/move_arm_pkg/hook/ament_prefix_path.dsv'
+[0.557s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/integration/install/move_arm_pkg/share/move_arm_pkg/hook/ament_prefix_path.sh'
+[0.559s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.559s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.566s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/root/integration/src/yolo_pkg' with build type 'ament_python'
+[0.566s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_pkg', 'ament_prefix_path')
+[0.567s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/integration/install/yolo_pkg/share/yolo_pkg/hook/ament_prefix_path.ps1'
+[0.568s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/integration/install/yolo_pkg/share/yolo_pkg/hook/ament_prefix_path.dsv'
+[0.569s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/integration/install/yolo_pkg/share/yolo_pkg/hook/ament_prefix_path.sh'
+[0.570s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.570s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.118s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/root/integration/src/move_arm_pkg'
+[1.119s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.119s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.658s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/root/integration/src/yolo_pkg'
+[1.659s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.659s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.721s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, rotate, check, build, bdist_egg, easy_install, editable_wheel, symlink_data, bdist_rpm, build_clib, setopt, install_data, install_lib, install_scripts, build_scripts, alias, build_ext, clean, bdist, install_headers, dist_info, install_egg_info, develop, bdist_dumb, install, egg_info, saveopts, build_py, bdist_wheel
+[2.728s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/integration/src/yolo_pkg': PYTHONPATH=/root/integration/build/yolo_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/integration/install/yolo_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_pkg build --build-base /root/integration/build/yolo_pkg/build install --record /root/integration/build/yolo_pkg/install.log --install-scripts $base/lib/yolo_pkg --single-version-externally-managed install_data
+[2.731s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, rotate, check, build, bdist_egg, easy_install, editable_wheel, symlink_data, bdist_rpm, build_clib, setopt, install_data, install_lib, install_scripts, build_scripts, alias, build_ext, clean, bdist, install_headers, dist_info, install_egg_info, develop, bdist_dumb, install, egg_info, saveopts, build_py, bdist_wheel
+[2.737s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/integration/src/move_arm_pkg': PYTHONPATH=/root/integration/build/move_arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/integration/install/move_arm_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/move_arm_pkg build --build-base /root/integration/build/move_arm_pkg/build install --record /root/integration/build/move_arm_pkg/install.log --install-scripts $base/lib/move_arm_pkg --single-version-externally-managed install_data
+[3.874s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/integration/src/move_arm_pkg' returned '0': PYTHONPATH=/root/integration/build/move_arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/integration/install/move_arm_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/move_arm_pkg build --build-base /root/integration/build/move_arm_pkg/build install --record /root/integration/build/move_arm_pkg/install.log --install-scripts $base/lib/move_arm_pkg --single-version-externally-managed install_data
+[3.883s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/move_arm_pkg' for CMake module files
+[3.885s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/move_arm_pkg' for CMake config files
+[3.888s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/move_arm_pkg/lib'
+[3.888s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/move_arm_pkg/bin'
+[3.888s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/move_arm_pkg/lib/pkgconfig/move_arm_pkg.pc'
+[3.889s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/move_arm_pkg/lib/python3.12/site-packages'
+[3.890s] Level 1:colcon.colcon_core.shell:create_environment_hook('move_arm_pkg', 'pythonpath')
+[3.891s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/integration/install/move_arm_pkg/share/move_arm_pkg/hook/pythonpath.ps1'
+[3.893s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/integration/install/move_arm_pkg/share/move_arm_pkg/hook/pythonpath.dsv'
+[3.894s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/integration/install/move_arm_pkg/share/move_arm_pkg/hook/pythonpath.sh'
+[3.897s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/move_arm_pkg/bin'
+[3.897s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(move_arm_pkg)
+[3.898s] INFO:colcon.colcon_core.shell:Creating package script '/root/integration/install/move_arm_pkg/share/move_arm_pkg/package.ps1'
+[3.902s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/integration/install/move_arm_pkg/share/move_arm_pkg/package.dsv'
+[3.904s] INFO:colcon.colcon_core.shell:Creating package script '/root/integration/install/move_arm_pkg/share/move_arm_pkg/package.sh'
+[3.906s] INFO:colcon.colcon_core.shell:Creating package script '/root/integration/install/move_arm_pkg/share/move_arm_pkg/package.bash'
+[3.908s] INFO:colcon.colcon_core.shell:Creating package script '/root/integration/install/move_arm_pkg/share/move_arm_pkg/package.zsh'
+[3.910s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/integration/install/move_arm_pkg/share/colcon-core/packages/move_arm_pkg)
+[3.920s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/yolo_pkg' for CMake module files
+[3.922s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/integration/src/yolo_pkg' returned '0': PYTHONPATH=/root/integration/build/yolo_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/integration/install/yolo_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_pkg build --build-base /root/integration/build/yolo_pkg/build install --record /root/integration/build/yolo_pkg/install.log --install-scripts $base/lib/yolo_pkg --single-version-externally-managed install_data
+[3.923s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/yolo_pkg' for CMake config files
+[3.926s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/yolo_pkg/lib'
+[3.926s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/yolo_pkg/bin'
+[3.926s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/yolo_pkg/lib/pkgconfig/yolo_pkg.pc'
+[3.927s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/yolo_pkg/lib/python3.12/site-packages'
+[3.928s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_pkg', 'pythonpath')
+[3.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/integration/install/yolo_pkg/share/yolo_pkg/hook/pythonpath.ps1'
+[3.930s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/integration/install/yolo_pkg/share/yolo_pkg/hook/pythonpath.dsv'
+[3.931s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/integration/install/yolo_pkg/share/yolo_pkg/hook/pythonpath.sh'
+[3.934s] Level 1:colcon.colcon_core.environment:checking '/root/integration/install/yolo_pkg/bin'
+[3.934s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolo_pkg)
+[3.935s] INFO:colcon.colcon_core.shell:Creating package script '/root/integration/install/yolo_pkg/share/yolo_pkg/package.ps1'
+[3.938s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/integration/install/yolo_pkg/share/yolo_pkg/package.dsv'
+[3.939s] INFO:colcon.colcon_core.shell:Creating package script '/root/integration/install/yolo_pkg/share/yolo_pkg/package.sh'
+[3.941s] INFO:colcon.colcon_core.shell:Creating package script '/root/integration/install/yolo_pkg/share/yolo_pkg/package.bash'
+[3.942s] INFO:colcon.colcon_core.shell:Creating package script '/root/integration/install/yolo_pkg/share/yolo_pkg/package.zsh'
+[3.944s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/integration/install/yolo_pkg/share/colcon-core/packages/yolo_pkg)
+[3.945s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.946s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.946s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.947s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.966s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[3.966s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.967s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.967s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.967s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.NotSupported: Unable to autolaunch a dbus-daemon without a $DISPLAY for X11
+[3.968s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.970s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/integration/install/local_setup.ps1'
+[3.972s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/integration/install/_local_setup_util_ps1.py'
+[3.977s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/integration/install/setup.ps1'
+[3.980s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/integration/install/local_setup.sh'
+[3.982s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/integration/install/_local_setup_util_sh.py'
+[3.984s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/integration/install/setup.sh'
+[3.987s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/integration/install/local_setup.bash'
+[3.989s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/integration/install/setup.bash'
+[3.991s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/integration/install/local_setup.zsh'
+[3.993s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/integration/install/setup.zsh'

@@ -1,0 +1,15 @@
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg/yolo_node.py
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg/__init__.py
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg/__pycache__/yolo_node.cpython-312.pyc
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg/__pycache__/__init__.cpython-312.pyc
+/root/integration/install/yolo_pkg/share/ament_index/resource_index/packages/yolo_pkg
+/root/integration/install/yolo_pkg/share/yolo_pkg/package.xml
+/root/integration/install/yolo_pkg/share/yolo_pkg/models/best.pt
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg-0.0.0-py3.12.egg-info/PKG-INFO
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg-0.0.0-py3.12.egg-info/zip-safe
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg-0.0.0-py3.12.egg-info/dependency_links.txt
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg-0.0.0-py3.12.egg-info/SOURCES.txt
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg-0.0.0-py3.12.egg-info/requires.txt
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg-0.0.0-py3.12.egg-info/entry_points.txt
+/root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg-0.0.0-py3.12.egg-info/top_level.txt
+/root/integration/install/yolo_pkg/lib/yolo_pkg/yolo_node

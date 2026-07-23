@@ -1,0 +1,26 @@
+running egg_info
+writing ../../build/move_arm_pkg/move_arm_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/move_arm_pkg/move_arm_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/move_arm_pkg/move_arm_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/move_arm_pkg/move_arm_pkg.egg-info/requires.txt
+writing top-level names to ../../build/move_arm_pkg/move_arm_pkg.egg-info/top_level.txt
+reading manifest file '../../build/move_arm_pkg/move_arm_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/move_arm_pkg/move_arm_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying move_arm_pkg/Arm_Lib.py -> /root/integration/build/move_arm_pkg/build/lib/move_arm_pkg
+copying move_arm_pkg/__init__.py -> /root/integration/build/move_arm_pkg/build/lib/move_arm_pkg
+copying move_arm_pkg/move_arm_node.py -> /root/integration/build/move_arm_pkg/build/lib/move_arm_pkg
+running install
+running install_lib
+copying /root/integration/build/move_arm_pkg/build/lib/move_arm_pkg/move_arm_node.py -> /root/integration/install/move_arm_pkg/lib/python3.12/site-packages/move_arm_pkg
+byte-compiling /root/integration/install/move_arm_pkg/lib/python3.12/site-packages/move_arm_pkg/move_arm_node.py to move_arm_node.cpython-312.pyc
+running install_data
+copying resource/move_arm_pkg -> /root/integration/install/move_arm_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /root/integration/install/move_arm_pkg/share/move_arm_pkg
+running install_egg_info
+removing '/root/integration/install/move_arm_pkg/lib/python3.12/site-packages/move_arm_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/move_arm_pkg/move_arm_pkg.egg-info to /root/integration/install/move_arm_pkg/lib/python3.12/site-packages/move_arm_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing move_arm_node script to /root/integration/install/move_arm_pkg/lib/move_arm_pkg
+writing list of installed files to '/root/integration/build/move_arm_pkg/install.log'

@@ -1,0 +1,35 @@
+[2.140s] Invoking command in '/root/integration/src/yolo_pkg': PYTHONPATH=/root/integration/build/yolo_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/integration/install/yolo_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_pkg build --build-base /root/integration/build/yolo_pkg/build install --record /root/integration/build/yolo_pkg/install.log --install-scripts $base/lib/yolo_pkg --single-version-externally-managed install_data
+[2.801s] running egg_info
+[2.850s] creating ../../build/yolo_pkg/yolo_pkg.egg-info
+[2.851s] writing ../../build/yolo_pkg/yolo_pkg.egg-info/PKG-INFO
+[2.852s] writing dependency_links to ../../build/yolo_pkg/yolo_pkg.egg-info/dependency_links.txt
+[2.852s] writing entry points to ../../build/yolo_pkg/yolo_pkg.egg-info/entry_points.txt
+[2.852s] writing requirements to ../../build/yolo_pkg/yolo_pkg.egg-info/requires.txt
+[2.853s] writing top-level names to ../../build/yolo_pkg/yolo_pkg.egg-info/top_level.txt
+[2.853s] writing manifest file '../../build/yolo_pkg/yolo_pkg.egg-info/SOURCES.txt'
+[2.956s] reading manifest file '../../build/yolo_pkg/yolo_pkg.egg-info/SOURCES.txt'
+[2.958s] writing manifest file '../../build/yolo_pkg/yolo_pkg.egg-info/SOURCES.txt'
+[2.958s] running build
+[2.959s] running build_py
+[2.959s] creating /root/integration/build/yolo_pkg/build/lib/yolo_pkg
+[2.959s] copying yolo_pkg/yolo_node.py -> /root/integration/build/yolo_pkg/build/lib/yolo_pkg
+[2.960s] copying yolo_pkg/__init__.py -> /root/integration/build/yolo_pkg/build/lib/yolo_pkg
+[2.960s] running install
+[2.971s] running install_lib
+[3.022s] creating /root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg
+[3.022s] copying /root/integration/build/yolo_pkg/build/lib/yolo_pkg/yolo_node.py -> /root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg
+[3.022s] copying /root/integration/build/yolo_pkg/build/lib/yolo_pkg/__init__.py -> /root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg
+[3.023s] byte-compiling /root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg/yolo_node.py to yolo_node.cpython-312.pyc
+[3.026s] byte-compiling /root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg/__init__.py to __init__.cpython-312.pyc
+[3.026s] running install_data
+[3.027s] creating /root/integration/install/yolo_pkg/share/ament_index/resource_index/packages
+[3.027s] copying resource/yolo_pkg -> /root/integration/install/yolo_pkg/share/ament_index/resource_index/packages
+[3.028s] copying package.xml -> /root/integration/install/yolo_pkg/share/yolo_pkg
+[3.028s] creating /root/integration/install/yolo_pkg/share/yolo_pkg/models
+[3.028s] copying yolo_pkg/models/best.pt -> /root/integration/install/yolo_pkg/share/yolo_pkg/models
+[3.060s] running install_egg_info
+[3.111s] Copying ../../build/yolo_pkg/yolo_pkg.egg-info to /root/integration/install/yolo_pkg/lib/python3.12/site-packages/yolo_pkg-0.0.0-py3.12.egg-info
+[3.113s] running install_scripts
+[3.217s] Installing yolo_node script to /root/integration/install/yolo_pkg/lib/yolo_pkg
+[3.218s] writing list of installed files to '/root/integration/build/yolo_pkg/install.log'
+[3.308s] Invoked command in '/root/integration/src/yolo_pkg' returned '0': PYTHONPATH=/root/integration/build/yolo_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/integration/install/yolo_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_pkg build --build-base /root/integration/build/yolo_pkg/build install --record /root/integration/build/yolo_pkg/install.log --install-scripts $base/lib/yolo_pkg --single-version-externally-managed install_data
